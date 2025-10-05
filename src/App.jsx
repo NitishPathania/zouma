@@ -24,8 +24,8 @@ const Fade = ({ delay = 0, y = 16, children, className = '' }) => (
 
 const IMAGES = [
   'https://images.unsplash.com/photo-1593642634367-d91a135587b5?q=80&w=1600&auto=format&fit=crop',
-  'https://images.unsplash.com/photo-1525186402429-b4ff38bedbec?q=80&w=1600&auto=format&fit=crop',
-  'https://images.unsplash.com/photo-1629136601705-901b5e4b1e56?q=80&w=1600&auto=format&fit=crop',
+  'https://images.unsplash.com/photo-1593642634367-d91a135587b5?q=80&w=1600&auto=format&fit=crop',
+  'https://images.unsplash.com/photo-1593642634367-d91a135587b5?q=80&w=1600&auto=format&fit=crop',
 ];
 
 export default function App() {
